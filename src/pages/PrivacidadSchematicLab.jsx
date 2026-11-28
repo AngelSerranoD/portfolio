@@ -12,7 +12,7 @@ import { AUTHOR, EMAIL } from '../data/profile';
 const TEXTOS = {
   es: {
     titulo: 'Política de privacidad de Schematic Lab',
-    fecha: 'Última actualización: 14 de octubre de 2026',
+    fecha: 'Última actualización: 28 de noviembre de 2026',
     intro:
       'Schematic Lab es una aplicación de escritorio para Windows, de Ángel Serrano Domínguez, que muestra en 3D schematics de Minecraft y calcula sus materiales.',
     secciones: [
@@ -26,8 +26,8 @@ const TEXTOS = {
         h: 'Qué lee y qué guarda en tu equipo',
         l: [
           'Los archivos de schematics (.litematic, .schem, .schematic, .nbt) que eliges importar. Se copian a la biblioteca de la app; el original no se modifica.',
-          'La carpeta .minecraft (por defecto %APPDATA%\\.minecraft, o la que elijas en Ajustes) para localizar las versiones de Minecraft instaladas, y el jar de la versión elegida para leer sus texturas y los nombres de los ítems. Las texturas no salen de tu equipo ni se redistribuyen.',
-          'Su biblioteca y sus ajustes: copias de los schematics, el historial de versiones, las miniaturas, un índice SQLite y las preferencias (tema, carpeta de Minecraft, versión de texturas, lo ya reunido en las listas de materiales). En la versión de la Microsoft Store se guardan en la carpeta privada que Windows reserva para la app (%LOCALAPPDATA%\\Packages\\…\\LocalState, y la caché de texturas en …\\LocalCache). En la versión del instalador de GitHub, en %APPDATA%\\com.aserrano.schematiclab\\, y la caché de texturas en %LOCALAPPDATA%\\com.aserrano.schematiclab\\.',
+          'La carpeta .minecraft (por defecto %APPDATA%\\.minecraft, o la que elijas en Ajustes) para localizar las versiones de Minecraft instaladas, y el jar de la versión elegida para leer sus texturas y los nombres de los ítems. Si eliges un idioma distinto del inglés, también los archivos de idioma de Minecraft de su carpeta assets. Las texturas y los nombres no salen de tu equipo ni se redistribuyen.',
+          'Su biblioteca y sus ajustes: copias de los schematics, el historial de versiones, las miniaturas, un índice SQLite y las preferencias (tema, idioma, carpeta de Minecraft, versión de texturas, lo ya reunido en las listas de materiales). En la versión de la Microsoft Store se guardan en la carpeta privada que Windows reserva para la app (%LOCALAPPDATA%\\Packages\\…\\LocalState, y la caché de texturas en …\\LocalCache). En la versión del instalador de GitHub, en %APPDATA%\\com.aserrano.schematiclab\\, y la caché de texturas en %LOCALAPPDATA%\\com.aserrano.schematiclab\\.',
           'Los archivos que exportas (CSV de materiales, schematics), en el sitio que eliges.',
         ],
         p: [
@@ -52,7 +52,7 @@ const TEXTOS = {
   },
   en: {
     titulo: 'Schematic Lab privacy policy',
-    fecha: 'Last updated: 14 October 2026',
+    fecha: 'Last updated: 28 November 2026',
     intro:
       'Schematic Lab is a Windows desktop app by Ángel Serrano Domínguez that shows Minecraft schematics in 3D and works out their materials.',
     secciones: [
@@ -66,8 +66,8 @@ const TEXTOS = {
         h: 'What it reads and stores on your computer',
         l: [
           'The schematic files (.litematic, .schem, .schematic, .nbt) you choose to import. They are copied into the app library; the original is not modified.',
-          'The .minecraft folder (by default %APPDATA%\\.minecraft, or the one you pick in Settings) to find the installed Minecraft versions, and the jar of the chosen version to read its textures and item names. Textures never leave your computer and are not redistributed.',
-          'Its library and settings: copies of the schematics, the version history, thumbnails, a SQLite index and the preferences (theme, Minecraft folder, texture version, what you have ticked off in materials lists). In the Microsoft Store version they are kept in the private folder Windows reserves for the app (%LOCALAPPDATA%\\Packages\\…\\LocalState, with the texture cache in …\\LocalCache). In the GitHub installer version, in %APPDATA%\\com.aserrano.schematiclab\\, with the texture cache in %LOCALAPPDATA%\\com.aserrano.schematiclab\\.',
+          'The .minecraft folder (by default %APPDATA%\\.minecraft, or the one you pick in Settings) to find the installed Minecraft versions, and the jar of the chosen version to read its textures and item names. If you choose a language other than English, also Minecraft’s language files from its assets folder. Textures and names never leave your computer and are not redistributed.',
+          'Its library and settings: copies of the schematics, the version history, thumbnails, a SQLite index and the preferences (theme, language, Minecraft folder, texture version, what you have ticked off in materials lists). In the Microsoft Store version they are kept in the private folder Windows reserves for the app (%LOCALAPPDATA%\\Packages\\…\\LocalState, with the texture cache in …\\LocalCache). In the GitHub installer version, in %APPDATA%\\com.aserrano.schematiclab\\, with the texture cache in %LOCALAPPDATA%\\com.aserrano.schematiclab\\.',
           'The files you export (materials CSV, schematics), wherever you choose.',
         ],
         p: [
