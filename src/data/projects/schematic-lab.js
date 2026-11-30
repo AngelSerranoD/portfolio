@@ -54,6 +54,11 @@ export default {
       body: 'Conducir la app ya compilada, como la usaría otra persona, sacó detalles que los tests no veían. La confirmación de Aplicar decía 662 bloques y el historial 661, porque un ladrillo se contaba dos veces. Pulsar Esc con cambios pendientes abría el aviso y lo cerraba en el acto, porque la misma pulsación llegaba al diálogo recién abierto. Y el giro automático se paraba solo en 3 de 14 arranques: con el dibujo bajo demanda dependía de que cada movimiento de cámara pidiera el siguiente fotograma, y ahora lo pide cada fotograma desde dentro.',
     },
   ],
+  // Trailer promocional (schematic-lab/promo, HyperFrames), copiado con faststart.
+  trailer: {
+    src: '/trailers/schematic-lab.mp4',
+    poster: '/trailers/schematic-lab.jpg',
+  },
   demoFrame: 'escritorio',
   demoNote:
     'Es el frontend real de la app de escritorio; lo que haría su núcleo de Rust lo responde aquí una copia simulada en memoria. No hay texturas de Minecraft: cada bloque va con su color medio, como la app recién instalada sin el juego. Se puede girar el modelo, inspeccionar bloques y ver los materiales. En Modificar los cambios se quedan en pendientes, pero «Aplicar» no guarda nada: tampoco se importa ni se exporta ningún archivo.',

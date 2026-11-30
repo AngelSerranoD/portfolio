@@ -84,6 +84,23 @@ export default function ProjectDetail() {
           </div>
         )}
 
+        {/* Trailer opcional: solo se descarga cuando se pulsa reproducir. */}
+        {project.trailer && (
+          <section className="mc-panel mt-6">
+            <h2 className="label">Trailer</h2>
+            <video
+              className="mt-4 block aspect-video w-full bg-black"
+              src={project.trailer.src}
+              poster={project.trailer.poster}
+              controls
+              playsInline
+              preload="none"
+            >
+              <a href={project.trailer.src}>Descargar el trailer</a>
+            </video>
+          </section>
+        )}
+
         {/* Descripción */}
         <section className="mc-panel mt-6 grid gap-x-16 gap-y-6 sm:grid-cols-[160px_1fr]">
           <h2 className="label pt-1">Sobre el proyecto</h2>
